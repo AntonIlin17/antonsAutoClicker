@@ -1,0 +1,13 @@
+# Exclude everything
+*
+
+# Include only these
+!autoclicker.py
+!dist/
+!dist/AntonsAutoclicker.exe
+!.gitignore
+
+# Exclude build artifacts
+build/
+__pycache__/
+*.spec
